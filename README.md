@@ -1,6 +1,9 @@
 <div align="center">
 
-<img src="assets/metalm-banner.svg" alt="MetaLM — from biological questions to executable science" width="100%" />
+<a href="metalm_demo_edited.mp4">
+  <img src="assets/illustrations/metalm-demo-poster.png" alt="MetaLM - from biological questions to executable science" width="100%" />
+</a>
+<!-- <img src="assets/metalm-banner.svg" alt="MetaLM - from biological questions to executable science" width="100%" /> -->
 
 <sub>RESEARCH AT UM6P · COLLEGE OF COMPUTING · BIOINFORMATICS LABORATORY</sub>
 
