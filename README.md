@@ -1,6 +1,7 @@
-# MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines
 
 <div align="center">
+  
+# MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines
 
 <a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
   <img src="assets/illustrations/metalm-demo-poster.png" alt="MetaLM - from biological questions to executable science" width="100%" />
