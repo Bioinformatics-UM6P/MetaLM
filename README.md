@@ -8,7 +8,7 @@
 **A metagenomics-specialized language model and an execution-grounded agentic research framework.**
 
 [![DOI:10.64898/2026.12.15.774124](https://zenodo.org/badge/DOI/10.64898/2026.12.15.774124.svg)](https://doi.org/10.64898/2026.12.15.774124)
-![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-EXPERT_LLM_&_AGENTIC_METAGENOMICS-0F766E?style=flat-square)
+![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-EXPERT_BIO--INFORMED_LLM_&_AGENTIC_METAGENOMICS-0F766E?style=flat-square)
 
 <a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
   <img src="assets/illustrations/metalm-demo-poster.png" alt="MetaLM - from biological questions to executable science" width="100%" />
