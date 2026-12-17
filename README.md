@@ -13,14 +13,14 @@
 
 **A metagenomics-specialized language model and an execution-grounded agentic research framework.**
 
-![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Research](https://img.shields.io/badge/RESEARCH-UM6P-2563EB?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-METAGENOMICS-0F766E?style=flat-square)
+![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Research](https://img.shields.io/badge/RESEARCH-UM6P-2563EB?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-AGENTIC_METAGENOMICS-0F766E?style=flat-square)
 
 </div>
 <br><br>
 
 ## A different way to approach metagenomic analysis
 
-<img src="assets/metalm-at-glance.png" alt="MetaLM at Glance" width="100%" />
+<img src="assets/metalm-at-glance2.png" alt="MetaLM at Glance" width="100%" />
 
 A biological question rarely arrives with a ready-made pipeline. Between raw sequencing data and a scientific conclusion lie tool choices, parameter decisions, dependencies, execution failures, and interpretation. **MetaLM investigates whether specialized language models can help bridge that gap**, not simply by writing code, but by working within an agentic system that executes and inspects computational analyses.
 
