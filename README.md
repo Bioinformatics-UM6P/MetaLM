@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="assets/metalm_demo_edited.mp4">
+<a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
   <img src="assets/illustrations/metalm-demo-poster.png" alt="MetaLM - from biological questions to executable science" width="100%" />
 </a>
 <!-- <img src="assets/metalm-banner.svg" alt="MetaLM - from biological questions to executable science" width="100%" /> -->
