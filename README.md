@@ -7,6 +7,7 @@
 ### From biological questions to executable science.
 **A metagenomics-specialized language model and an execution-grounded agentic research framework.**
 
+[![DOI:10.64898/2026.12.15.774124](https://zenodo.org/badge/DOI/10.64898/2026.12.15.774124.svg)](https://doi.org/10.64898/2026.12.15.774124)
 ![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Research](https://img.shields.io/badge/RESEARCH-UM6P-2563EB?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-AGENTIC_METAGENOMICS-0F766E?style=flat-square)
 
 <a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
@@ -68,11 +69,25 @@ See the [release roadmap](ROADMAP.md) for the planned repository structure.
 
 Star the repository to keep it on your radar, or use **Watch → Custom → Releases** on GitHub to follow future releases.
 
-## Research affiliation
-
-**Bioinformatics Laboratory**  
-**College of Computing**  
-**Mohammed VI Polytechnic University (UM6P)**
+<!--
+## Citation
+If you have used MetaLM in your research, please kindly cite the following publication:
+```bib
+@article{10.1093/bib/bbaf311,
+    author = {Akotenou, Genereux and El Allali, Achraf},
+    title = {Genomic language models (gLMs) decode bacterial genomes for improved gene prediction and translation initiation site identification},
+    journal = {Briefings in Bioinformatics},
+    volume = {26},
+    number = {4},
+    pages = {bbaf311},
+    year = {2025},
+    month = {07},
+    issn = {1477-4054},
+    doi = {10.1093/bib/bbaf311},
+    url = {https://doi.org/10.1093/bib/bbaf311},
+    eprint = {https://academic.oup.com/bib/article-pdf/26/4/bbaf311/63649237/bbaf311.pdf},
+}
+```-->
 
 <!-- Research team: **Genereux Akotenou · Youssef Lamrabi · Achraf El Allali** -->
 
