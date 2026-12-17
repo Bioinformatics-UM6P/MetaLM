@@ -3,20 +3,18 @@
   
 # MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines
 
+
+### From biological questions to executable science.
+**A metagenomics-specialized language model and an execution-grounded agentic research framework.**
+
+![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Research](https://img.shields.io/badge/RESEARCH-UM6P-2563EB?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-AGENTIC_METAGENOMICS-0F766E?style=flat-square)
+
 <a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
   <img src="assets/illustrations/metalm-demo-poster.png" alt="MetaLM - from biological questions to executable science" width="100%" />
 </a>
 <!-- <img src="assets/metalm-banner.svg" alt="MetaLM - from biological questions to executable science" width="100%" /> -->
 
 <sub>RESEARCH AT UM6P · COLLEGE OF COMPUTING · BIOINFORMATICS LABORATORY</sub>
-
-# MetaLM
-
-### From biological questions to executable science.
-
-**A metagenomics-specialized language model and an execution-grounded agentic research framework.**
-
-![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Research](https://img.shields.io/badge/RESEARCH-UM6P-2563EB?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-AGENTIC_METAGENOMICS-0F766E?style=flat-square)
 
 </div>
 <br><br>
