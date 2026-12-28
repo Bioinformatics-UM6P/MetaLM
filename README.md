@@ -13,7 +13,6 @@
 <a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
   <img src="assets/illustrations/metalm-demo-poster.png" alt="MetaLM - from biological questions to executable science" width="100%" />
 </a>
-<!-- <img src="assets/metalm-banner.svg" alt="MetaLM - from biological questions to executable science" width="100%" /> -->
 
 <sub>RESEARCH AT UM6P · COLLEGE OF COMPUTING · BIOINFORMATICS LABORATORY</sub>
 
@@ -31,15 +30,15 @@ A biological question rarely arrives with a ready-made pipeline. Between raw seq
 
 ## The research ecosystem
 
-| Explore                            | Research component | What it is preparing                                          |
-| :--------------------------------- | :----------------- | :------------------------------------------------------------ |
-| [**01 · Dataset**](dataset/)       | **MetaGen-Inst**   | Curated metagenomics instruction data and curation resources. |
-| [**02 · Model**](model/)           | **MetaLM**         | Specialized model adapters and inference resources.           |
-| [**03 · Agent**](agent/)           | **MetaLM-Agent**   | Planning, execution, validation, and workflow orchestration.  |
-| [**04 · Benchmarks**](benchmarks/) | **Evaluation**     | Model-level and publication-anchored evaluation materials.    |
-| [**05 · Examples**](examples/)     | **Case studies**   | Reproducible analysis walkthroughs and example outputs.       |
-| [**06 · Docs**](docs/)             | **Guides**         | Architecture, installation, and research documentation.       |
-| [**07 · Scripts**](scripts/)       | **Utilities**      | Setup, validation, and reproducibility helpers.               |
+| Component      | Name         | What it will provide                                          | Status      |
+| :------------- | :----------- | :------------------------------------------------------------ | :---------- |
+| **Dataset**    | MetaGen-Inst | Curated metagenomics instruction data and curation resources. | Coming soon |
+| **Model**      | MetaLM       | Specialized model adapters and inference resources.           | Coming soon |
+| **Agent**      | MetaLM-Agent | Planning, execution, validation, and workflow orchestration.  | Coming soon |
+| **Benchmarks** | Evaluation   | Model-level and publication-anchored evaluation materials.    | Coming soon |
+| **Examples**   | Case studies | Reproducible analysis walkthroughs and example outputs.       | Coming soon |
+| **Docs**       | Guides       | Architecture, installation, and research documentation.       | Coming soon |
+| **Scripts**    | Utilities    | Setup, validation, and reproducibility helpers.               | Coming soon |
 
 <br>
 
@@ -61,9 +60,9 @@ The underlying research examines **domain adaptation**, **scientific workflow ex
 
 ## Release status
 
-This repository is currently a **research preview**. The illustrated section pages explain the planned contents; they are not placeholders for downloadable model weights, datasets, or runnable software. Those materials will be added as they become ready for public release. Dates, licensing, and formal citation details will be announced with the corresponding artifacts.
+This repository is currently a **research preview**. Model weights, datasets, and runnable software are not yet available here; they will be added as they become ready for public release. Dates, licensing, and formal citation details will be announced with the corresponding artifacts.
 
-See the [release roadmap](ROADMAP.md) for the planned repository structure.
+See the [release roadmap](ROADMAP.md) for the planned components.
 
 ## Follow the project
 
