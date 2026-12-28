@@ -8,8 +8,8 @@
 ### From biological questions to executable science.
 **A metagenomics-specialized language model and an execution-grounded agentic research framework.**
 
-[![DOI:10.64898/2026.12.15.774124](https://zenodo.org/badge/DOI/10.64898/2026.12.15.774124.svg)](https://doi.org/10.64898/2026.12.15.774124)
-![Release](https://img.shields.io/badge/RELEASE-IN_PREPARATION-64748B?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-EXPERT_BIO--INFORMED_LLM_&_AGENTIC_METAGENOMICS-0F766E?style=flat-square)
+[![DOI:10.64898/2026.12.15.774124](https://img.shields.io/badge/DOI-10.64898%2F2026.12.15.774124-1F6FEB?style=flat-square)](https://doi.org/10.64898/2026.12.15.774124)
+![Release](https://img.shields.io/badge/RELEASE-RESEARCH_PREVIEW-64748B?style=flat-square) ![Domain](https://img.shields.io/badge/DOMAIN-EXPERT_BIO--INFORMED_LLM_&_AGENTIC_METAGENOMICS-0F766E?style=flat-square)
 
 
 <a href="https://genereux-akotenou.github.io/assets/images/metalm_demo_edited.mp4">
@@ -90,14 +90,11 @@ If Docker works without `sudo` on your machine (`docker ps` runs), you can drop 
 
 This repository is currently a **research preview**. A test version is available on request (see [Try MetaLM](#try-metalm)). Source code, datasets, and benchmarks are not yet public; they will be added as they become ready for release. Dates and licensing will be announced with the corresponding artifacts.
 
-See the [release roadmap](ROADMAP.md) for the planned components.
-Star the repository to keep it on your radar, or use **Watch → Custom → Releases** on GitHub to follow future releases.
+See the [release roadmap](ROADMAP.md) for the planned components.Star the repository to keep it on your radar, or use **Watch → Custom → Releases** on GitHub to follow future releases.
 
 ## Citation
 
 If you use MetaLM in your research, please cite our preprint:
-
-> Akotenou G., Lamrabi Y., El Allali A. **MetaLM: A Specialized Large Language Model and Agentic System for Generating and Executing Metagenomic Pipelines.** *bioRxiv* (2026). [doi:10.64898/2026.12.15.774124](https://doi.org/10.64898/2026.12.15.774124)
 
 ```bib
 @article{Akotenou2026.12.15.774124,
